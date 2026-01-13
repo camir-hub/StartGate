@@ -1,0 +1,45 @@
+/* Estilo para simular el espacio */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  height: 100%;
+}
+
+/* Canvas ocupa toda la pantalla */
+#starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Contenido encima del canvas */
+.content-overlay {
+  position: relative;
+  z-index: 2;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  font-family: 'Courier New', monospace;
+}
+
+.content-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.content-overlay nav a {
+  color: #66f;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.content-overlay nav a:hover {
+  text-decoration: underline;
+}

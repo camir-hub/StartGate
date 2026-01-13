@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- 
+    Etiqueta 'title': define el título de la pestaña.
+    Etiqueta 'link': conecta hoja de estilos (atributo 'rel' y 'href').
+  -->
+  <title>Universo Estelar</title>
+  <link rel="stylesheet" href="../Statics/css/space.css" />
+</head>
+<body>
+  <!-- 
+    Canvas: elemento HTML5 para gráficos dinámicos.
+    Atributos 'id', 'width', 'height' permiten controlarlo desde JS.
+  -->
+  <canvas id="starfield"></canvas>
+
+  <div class="content-overlay">
+    <h1>Explora el Espacio Profundo de las estrellas
+    </h1>
+    <nav>
+      <!-- 
+        Enrutamiento relativo entre páginas usando 'href'.
+        Cada enlace apunta a otra página dentro de /Site/.
+      -->
+      <a href="index.html">Inicio_1</a> |
+      <a href="explore.html">Explorar_1</a> |
+      <a href="data.html">Datos_1</a>
+    </nav>
+    <p>Observa miles de estrellas simuladas en tiempo real.</p>
+    <!-- 
+      Imagen vectorial desde Misc/Vector: escalable y ligera.
+    -->
+    <img src="../../Misc/Vector/telescope.svg" alt="Telescopio" width="60" />
+  </div>
+
+  <!-- 
+    Script al final para asegurar que el DOM esté listo antes de ejecutar.
+  -->
+  <script src="../Statics/js/stars.js"></script>
+</body>
+</html>
